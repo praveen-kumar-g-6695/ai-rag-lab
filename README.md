@@ -1,0 +1,1 @@
+Build a production-grade Retrieval-Augmented Generation (RAG) application for industrial and manufacturing knowledge. Learn and implement it incrementally, strengthening each component through hands-on experiments and measurable evaluation so the system can provide accurate, reliable, and source-grounded answers from technical and operational documentation.
